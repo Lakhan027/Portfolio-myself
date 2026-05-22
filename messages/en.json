@@ -1,0 +1,110 @@
+{
+  "nav": {
+    "about": "About",
+    "services": "Services",
+    "skills": "Skills",
+    "projects": "Projects",
+    "experience": "Experience",
+    "education": "Education",
+    "contact": "Contact",
+    "blog": "Blog"
+  },
+  "hero": {
+    "badge_current": "Currently at Perimattic",
+    "badge_open": "Open to Opportunities",
+    "subtitle": "Full Stack Engineer",
+    "description": "Results-driven Full Stack Software Engineer with 2.6+ years of experience architecting and deploying scalable web applications. Successfully delivered 5+ production applications serving 10,000+ users with 99%+ uptime.",
+    "cta_contact": "Get In Touch",
+    "cta_experience": "View Experience",
+    "cta_cv": "Download CV"
+  },
+  "stats": {
+    "title": "By the Numbers"
+  },
+  "summary": {
+    "title": "Professional Summary",
+    "body": "Results-driven Full Stack Software Engineer with 2.6+ years of experience architecting and deploying scalable web applications. Proven expertise in building secure RESTful APIs, real-time communication systems, and enterprise-grade platforms. Successfully delivered 5+ production applications serving 10,000+ users with 99%+ uptime. Specializes in performance optimization, payment gateway integration, authentication systems, and responsive UI development."
+  },
+  "projects": {
+    "title": "Featured Projects",
+    "subtitle": "Showcasing real-world applications built with modern technologies",
+    "status_enterprise": "Private / Enterprise",
+    "status_live": "Live Product",
+    "status_personal": "Personal Project",
+    "confidential": "Confidential",
+    "view_live": "Live",
+    "view_github": "GitHub"
+  },
+  "services": {
+    "title": "What I Do",
+    "subtitle": "End-to-end engineering — from pixel to production"
+  },
+  "skills": {
+    "title": "Technical Skills",
+    "subtitle": "Comprehensive expertise in modern web development technologies"
+  },
+  "experience": {
+    "title": "Professional Experience",
+    "subtitle": "Delivering scalable web solutions with modern technologies"
+  },
+  "education": {
+    "title": "Education",
+    "subtitle": "Academic foundation in computer science and emerging technologies",
+    "specialization_label": "Specialization"
+  },
+  "personal": {
+    "title": "Personal Information",
+    "languages": "Languages",
+    "nationality": "Nationality",
+    "dob": "Date of Birth",
+    "phone": "Phone"
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Have a project in mind? Let's talk — I'll reply within 24 hours",
+    "info_title": "Contact Info",
+    "label_email": "Email",
+    "label_phone": "Phone / WhatsApp",
+    "label_linkedin": "LinkedIn",
+    "label_location": "Location",
+    "form_name": "Your Name",
+    "form_name_placeholder": "John Doe",
+    "form_email": "Email Address",
+    "form_email_placeholder": "john@company.com",
+    "form_subject": "Subject",
+    "form_subject_placeholder": "Project Inquiry / Collaboration / Job Offer",
+    "form_message": "Message",
+    "form_message_placeholder": "Tell me about your project or opportunity...",
+    "send": "Send Message",
+    "sending": "Sending...",
+    "success": "Message sent! I'll reply within 24 hours.",
+    "error": "Failed to send. Please email me directly."
+  },
+  "testimonials": {
+    "title": "What People Say",
+    "subtitle": "Feedback from colleagues and collaborators"
+  },
+  "footer": {
+    "tagline": "Let's Connect",
+    "description": "Ready to collaborate on your next project? Let's build something exceptional together.",
+    "copyright": "Lakhan Sharma. All rights reserved."
+  },
+  "chat": {
+    "title": "Ask About Lakhan",
+    "status": "AI Assistant",
+    "placeholder": "Ask me anything about Lakhan...",
+    "welcome": "Hi! I'm Lakhan's AI assistant. Ask me anything about his skills, experience, or projects!",
+    "suggestions": ["Skills?", "Experience?", "Projects?", "Contact?"],
+    "error": "Something went wrong. Please try again.",
+    "open": "Open AI Assistant",
+    "close": "Close chat"
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Thoughts on engineering, architecture, and lessons from production",
+    "read_more": "Read article",
+    "min_read": "min read",
+    "back": "Back to blog",
+    "empty": "No posts yet. Check back soon."
+  }
+}

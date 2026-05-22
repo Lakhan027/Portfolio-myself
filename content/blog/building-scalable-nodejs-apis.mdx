@@ -1,0 +1,81 @@
+---
+title: Building Scalable Node.js APIs — Lessons from 50,000 Daily Requests
+date: 2025-03-15
+description: What I learned optimizing the AAI Jaipur enterprise system to handle 800+ concurrent users and 50,000+ daily API requests — from RBAC architecture to Winston logging.
+tags: [Node.js, Backend, Performance, Architecture]
+---
+
+## The Problem
+
+When I joined CoreV Systems to build the AAI Jaipur enterprise management system, the brief was simple: build a backend that could handle hundreds of concurrent users without falling over. What I actually learned was that "not falling over" is the easy part — the hard part is understanding *why* your system slows down and knowing where to pull the levers.
+
+## Authentication Architecture First
+
+The first decision that pays dividends everywhere else is your auth model. We chose **JWT + bcrypt** with a 4-level RBAC system from day one.
+
+```typescript
+// Middleware that gates every protected route
+export function requireRole(minLevel: number) {
+  return (req: Request, res: Response, next: NextFunction) => {
+    const user = req.user; // set by JWT middleware
+    if (!user || user.accessLevel < minLevel) {
+      return res.status(403).json({ error: 'Insufficient permissions' });
+    }
+    next();
+  };
+}
+```
+
+Having this abstracted into middleware meant we never had authorization logic scattered across controllers. Every route declaration was self-documenting:
+
+```typescript
+router.get('/admin/users',  requireRole(4), getUsersHandler);
+router.get('/reports',      requireRole(2), getReportsHandler);
+router.get('/my-profile',   requireRole(1), getProfileHandler);
+```
+
+## Database Schema: Normalize Early
+
+We had 15+ interconnected tables, but the single best decision was building a proper normalized schema before writing a single route. Denormalization to chase performance came later, not first.
+
+Key lesson: **index your foreign keys and your most common `WHERE` clause columns from day one.** Adding indexes later on a table with millions of rows is painful. We added composite indexes on `(user_id, created_at)` for every audit/log table and the difference was measurable immediately.
+
+## Logging That Actually Helps
+
+I see projects using `console.log` for everything. This is fine locally, but in production you need structured logs with levels.
+
+```typescript
+import winston from 'winston';
+
+export const logger = winston.createLogger({
+  level: process.env.LOG_LEVEL || 'info',
+  format: winston.format.combine(
+    winston.format.timestamp(),
+    winston.format.json(),
+  ),
+  transports: [
+    new winston.transports.File({ filename: 'logs/error.log', level: 'error' }),
+    new winston.transports.File({ filename: 'logs/combined.log' }),
+  ],
+});
+```
+
+Pair this with **Morgan** for HTTP request logging and you get a full picture of what your API is doing without littering your business logic with log calls.
+
+## The 30% Performance Gain
+
+The "30% performance improvement" I mention in my resume came from three specific things:
+
+1. **N+1 query elimination** — audited every route with query logging enabled and found several `findMany` calls inside loops
+2. **Response caching** for read-heavy endpoints that hit the same reference data on every request
+3. **Connection pooling** — we were creating new DB connections per request in the initial implementation
+
+None of these are exotic. They're the standard hits you take if you build fast and don't profile early. The fix is profiling regularly, not coding differently.
+
+## What I'd Do Differently
+
+- **Add request ID correlation from day one.** When you have 50,000 requests a day, matching a log line to a user report is extremely hard without a correlation ID threaded through every log entry.
+- **Rate limit earlier.** We added rate limiting at the API gateway level after launch. It should have been there from request one.
+- **Write load tests before go-live.** We got lucky — the traffic ramp was gradual. Don't rely on luck.
+
+The system is still running, handling load, and the team added several modules on top of the foundation without needing to touch the core auth or logging layers. That's the real measure of good architecture.

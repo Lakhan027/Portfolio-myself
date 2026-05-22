@@ -1,0 +1,110 @@
+{
+  "nav": {
+    "about": "परिचय",
+    "services": "सेवाएं",
+    "skills": "कौशल",
+    "projects": "प्रोजेक्ट",
+    "experience": "अनुभव",
+    "education": "शिक्षा",
+    "contact": "संपर्क",
+    "blog": "ब्लॉग"
+  },
+  "hero": {
+    "badge_current": "वर्तमान में Perimattic में",
+    "badge_open": "अवसरों के लिए उपलब्ध",
+    "subtitle": "Full Stack Engineer",
+    "description": "2.6+ वर्षों के अनुभव के साथ scalable web applications बनाने वाले Full Stack Engineer। 10,000+ उपयोगकर्ताओं की सेवा करने वाले 5+ production applications सफलतापूर्वक deliver किए।",
+    "cta_contact": "संपर्क करें",
+    "cta_experience": "अनुभव देखें",
+    "cta_cv": "CV डाउनलोड करें"
+  },
+  "stats": {
+    "title": "आंकड़ों में"
+  },
+  "summary": {
+    "title": "पेशेवर सारांश",
+    "body": "2.6+ वर्षों के अनुभव के साथ scalable web applications बनाने वाले Full Stack Engineer। Secure RESTful APIs, real-time systems, और enterprise platforms में विशेषज्ञता। 10,000+ उपयोगकर्ताओं की सेवा करने वाले 5+ production applications सफलतापूर्वक deliver किए।"
+  },
+  "projects": {
+    "title": "प्रमुख प्रोजेक्ट",
+    "subtitle": "आधुनिक तकनीकों से बनाए गए वास्तविक applications",
+    "status_enterprise": "निजी / Enterprise",
+    "status_live": "Live Product",
+    "status_personal": "Personal Project",
+    "confidential": "गोपनीय",
+    "view_live": "Live देखें",
+    "view_github": "GitHub"
+  },
+  "services": {
+    "title": "मैं क्या करता हूं",
+    "subtitle": "Pixel से production तक — end-to-end engineering"
+  },
+  "skills": {
+    "title": "तकनीकी कौशल",
+    "subtitle": "आधुनिक web development technologies में व्यापक विशेषज्ञता"
+  },
+  "experience": {
+    "title": "पेशेवर अनुभव",
+    "subtitle": "आधुनिक तकनीकों से scalable web solutions deliver करना"
+  },
+  "education": {
+    "title": "शिक्षा",
+    "subtitle": "Computer science और emerging technologies में academic foundation",
+    "specialization_label": "विशेषज्ञता"
+  },
+  "personal": {
+    "title": "व्यक्तिगत जानकारी",
+    "languages": "भाषाएं",
+    "nationality": "राष्ट्रीयता",
+    "dob": "जन्म तिथि",
+    "phone": "फोन"
+  },
+  "contact": {
+    "title": "संपर्क करें",
+    "subtitle": "कोई project है? बात करें — मैं 24 घंटों में जवाब दूंगा",
+    "info_title": "संपर्क जानकारी",
+    "label_email": "ईमेल",
+    "label_phone": "फोन / WhatsApp",
+    "label_linkedin": "LinkedIn",
+    "label_location": "स्थान",
+    "form_name": "आपका नाम",
+    "form_name_placeholder": "राहुल शर्मा",
+    "form_email": "ईमेल पता",
+    "form_email_placeholder": "rahul@company.com",
+    "form_subject": "विषय",
+    "form_subject_placeholder": "Project / सहयोग / नौकरी",
+    "form_message": "संदेश",
+    "form_message_placeholder": "अपने project के बारे में बताएं...",
+    "send": "संदेश भेजें",
+    "sending": "भेज रहे हैं...",
+    "success": "संदेश भेजा गया! मैं 24 घंटों में जवाब दूंगा।",
+    "error": "भेजने में विफल। कृपया सीधे ईमेल करें।"
+  },
+  "testimonials": {
+    "title": "लोग क्या कहते हैं",
+    "subtitle": "सहकर्मियों और सहयोगियों की प्रतिक्रिया"
+  },
+  "footer": {
+    "tagline": "जुड़ें",
+    "description": "अपने अगले project पर सहयोग करने के लिए तैयार? आइए कुछ असाधारण बनाएं।",
+    "copyright": "Lakhan Sharma। सर्वाधिकार सुरक्षित।"
+  },
+  "chat": {
+    "title": "Lakhan के बारे में पूछें",
+    "status": "AI Assistant",
+    "placeholder": "Lakhan के बारे में कुछ भी पूछें...",
+    "welcome": "नमस्ते! मैं Lakhan का AI assistant हूं। उनके skills, experience, या projects के बारे में पूछें!",
+    "suggestions": ["Skills?", "Experience?", "Projects?", "Contact?"],
+    "error": "कुछ गलत हो गया। कृपया फिर प्रयास करें।",
+    "open": "AI Assistant खोलें",
+    "close": "चैट बंद करें"
+  },
+  "blog": {
+    "title": "ब्लॉग",
+    "subtitle": "Engineering, architecture, और production से सीखी बातें",
+    "read_more": "लेख पढ़ें",
+    "min_read": "मिनट",
+    "back": "ब्लॉग पर वापस",
+    "empty": "अभी कोई post नहीं। जल्द आएगा।"
+  }
+}
