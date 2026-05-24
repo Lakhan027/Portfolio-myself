@@ -44,22 +44,14 @@ export default async function LocaleLayout({
   const messages = await getMessages();
 
   return (
-    <html lang={locale} suppressHydrationWarning className={inter.variable}>
-      <body className="bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 antialiased">
-        <ThemeProvider attribute="class" defaultTheme="light" enableSystem>
-          <NextIntlClientProvider messages={messages}>
-            {/* Skip navigation */}
-            <a href="#about" className="skip-nav">
-              Skip to main content
-            </a>
-
-            <ScrollProgress />
-            {children}
-            <ScrollToTop />
-            <ChatWidget />
-          </NextIntlClientProvider>
-        </ThemeProvider>
-      </body>
-    </html>
+    <ThemeProvider attribute="class" defaultTheme="light" enableSystem>
+      <NextIntlClientProvider messages={messages}>
+        <a href="#about" className="skip-nav">Skip to main content</a>
+        <ScrollProgress />
+        {children}
+        <ScrollToTop />
+        <ChatWidget />
+      </NextIntlClientProvider>
+    </ThemeProvider>
   );
 }

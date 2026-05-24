@@ -53,3 +53,5 @@ desktop.ini
 .turbo/
 .vercel/
 .netlify/
+
+/src/generated/prisma

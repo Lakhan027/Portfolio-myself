@@ -1,4 +1,11 @@
-// Root layout — required by Next.js. Actual HTML/body lives in [locale]/layout.tsx.
+import '@/app/globals.css';
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  return children;
+  return (
+    <html suppressHydrationWarning>
+      <body suppressHydrationWarning>
+        {children}
+      </body>
+    </html>
+  );
 }
