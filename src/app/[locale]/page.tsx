@@ -20,9 +20,9 @@ export default function HomePage() {
         <HeroSection />
         <StatsSection />
         <SummarySection />
-        <ProjectsSection />
         <ServicesSection />
         <SkillsSection />
+        <ProjectsSection />
         <ExperienceSection />
         <EducationSection />
         <PersonalSection />
