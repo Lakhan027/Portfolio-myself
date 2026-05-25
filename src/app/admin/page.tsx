@@ -1,3 +1,5 @@
+export const dynamic = "force-dynamic";
+
 import { prisma } from '@/lib/prisma';
 import { FolderKanban, Briefcase, MessageSquareQuote } from 'lucide-react';
 
@@ -9,9 +11,9 @@ export default async function AdminDashboard() {
   ]);
 
   const stats = [
-    { label: 'Projects',     count: projects,     icon: FolderKanban,        gradient: 'from-blue-500 to-blue-600',    href: '/admin/projects' },
-    { label: 'Experience',   count: experience,   icon: Briefcase,           gradient: 'from-indigo-500 to-violet-600', href: '/admin/experience' },
-    { label: 'Testimonials', count: testimonials, icon: MessageSquareQuote,  gradient: 'from-violet-500 to-violet-700', href: '/admin/testimonials' },
+    { label: 'Projects', count: projects, icon: FolderKanban, gradient: 'from-blue-500 to-blue-600', href: '/admin/projects' },
+    { label: 'Experience', count: experience, icon: Briefcase, gradient: 'from-indigo-500 to-violet-600', href: '/admin/experience' },
+    { label: 'Testimonials', count: testimonials, icon: MessageSquareQuote, gradient: 'from-violet-500 to-violet-700', href: '/admin/testimonials' },
   ];
 
   return (
