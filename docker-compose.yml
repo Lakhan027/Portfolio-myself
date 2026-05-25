@@ -1,0 +1,15 @@
+services:
+  portfolio:
+    image: lakhan027/portfolio:latest   # pulls from Docker Hub
+    container_name: portfolio
+    restart: always
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env                            # DATABASE_URL, GEMINI_API_KEY, etc.
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:3000"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
